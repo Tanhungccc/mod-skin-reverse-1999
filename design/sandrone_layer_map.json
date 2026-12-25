@@ -1,0 +1,341 @@
+{
+  "description_vi": "Bảng tra lớp ảnh và gợi ý gắn xương. Tên xương là đề xuất cho bản thử, chưa được đối chiếu với dự án Spine. Tệp này không dùng để import skeleton.",
+  "named_copy": "sandrone_lucy_308602_named.psd",
+  "named_copy_sha256": "ca446fc02b5446eb94f62848551af40ff13387fb5596e4811803c4ce8e33ba2b",
+  "convention_vi": "Đánh số từ dưới lên, 00 ở đáy. L và R theo phía trái và phải của người nhìn. Hộp tọa độ dựa trên alpha gốc trước khi áp mặt nạ, chỉ dùng để định vị. Giữ nguyên mặt nạ khi xuất.",
+  "vfx_suggestion_vi": "Thử thêm điểm neo fx_hand_L là con của hand_L hoặc fx_hand_R là con của hand_R. Dùng cho ánh sáng lúc ra đòn. Đặt hiệu ứng va chạm ở mục tiêu riêng.",
+  "file": "sandrone_lucy_308602.psd",
+  "sha256": "0dd7c3049d7694297fc0d3cf3a902d6cf68b38290016feb86b558df6dd65cc11",
+  "canvas_px": [
+    2048,
+    2048
+  ],
+  "index_order": "psd-tools, index 0 = bottom. L and R are screen left and right.",
+  "bbox_px": "[left,top,right,bottom], origin top-left, exclusive right/bottom, alpha > 0.5. Diagnostic only. Preserve full alpha when exporting.",
+  "layers": [
+    {
+      "index": 0,
+      "name": "Layer",
+      "bbox_px": [
+        846,
+        52,
+        1246,
+        490
+      ],
+      "pixels_alpha_gt_half": 65582,
+      "new_name": "00_bonnet_ribbon",
+      "suggested_bones": [
+        "head",
+        "ribbon"
+      ],
+      "review_vi": "Mũ và nơ dính nhau. Tách nơ nếu muốn cho đuôi nơ đung đưa."
+    },
+    {
+      "index": 1,
+      "name": "Layer",
+      "bbox_px": [
+        844,
+        179,
+        1203,
+        845
+      ],
+      "pixels_alpha_gt_half": 86122,
+      "new_name": "01_head_long_hair",
+      "suggested_bones": [
+        "head",
+        "lock_L",
+        "lock_R"
+      ],
+      "review_vi": "Có cả mặt và tóc. Tách hai lọn dài và kiểm tra mặt trùng với lớp 12 trước khi xoay đầu."
+    },
+    {
+      "index": 2,
+      "name": "Layer",
+      "bbox_px": [
+        569,
+        1264,
+        1476,
+        1912
+      ],
+      "pixels_alpha_gt_half": 264107,
+      "new_name": "02_skirt_back",
+      "suggested_bones": [
+        "hips",
+        "train_L",
+        "train_R"
+      ],
+      "review_vi": "Hai tà sau đi cùng nhau. Chia trọng số từng bên, giữ mép trên theo hông."
+    },
+    {
+      "index": 3,
+      "name": "Layer",
+      "bbox_px": [
+        850,
+        1063,
+        1010,
+        2037
+      ],
+      "pixels_alpha_gt_half": 95170,
+      "new_name": "03_leg_L",
+      "suggested_bones": [
+        "thigh_L",
+        "shin_L",
+        "foot_L"
+      ],
+      "review_vi": "Chân liền từ đùi tới giày. Kiểm tra mép váy phía trên và phần giày trùng 05."
+    },
+    {
+      "index": 4,
+      "name": "Layer",
+      "bbox_px": [
+        1035,
+        1060,
+        1196,
+        2038
+      ],
+      "pixels_alpha_gt_half": 92921,
+      "new_name": "04_leg_R",
+      "suggested_bones": [
+        "thigh_R",
+        "shin_R",
+        "foot_R"
+      ],
+      "review_vi": "Chân liền từ đùi tới giày. Kiểm tra mép váy phía trên và phần giày trùng 06."
+    },
+    {
+      "index": 5,
+      "name": "Layer",
+      "bbox_px": [
+        910,
+        1829,
+        1007,
+        2048
+      ],
+      "pixels_alpha_gt_half": 15709,
+      "new_name": "05_shoe_L",
+      "suggested_bones": [
+        "foot_L"
+      ],
+      "review_vi": "Xử lý giày ở lớp 03 trước khi xoay cổ chân. Kiểm tra đế sát đáy ảnh."
+    },
+    {
+      "index": 6,
+      "name": "Layer",
+      "bbox_px": [
+        1042,
+        1830,
+        1139,
+        2048
+      ],
+      "pixels_alpha_gt_half": 15577,
+      "new_name": "06_shoe_R",
+      "suggested_bones": [
+        "foot_R"
+      ],
+      "review_vi": "Xử lý giày ở lớp 04 trước khi xoay cổ chân. Kiểm tra đế sát đáy ảnh."
+    },
+    {
+      "index": 7,
+      "name": "Layer",
+      "bbox_px": [
+        985,
+        397,
+        1060,
+        499
+      ],
+      "pixels_alpha_gt_half": 6868,
+      "new_name": "07_neck_chin",
+      "suggested_bones": [
+        "neck"
+      ],
+      "review_vi": "Vùng cổ có một phần cằm và miệng. Kiểm tra khi ngẩng đầu."
+    },
+    {
+      "index": 8,
+      "name": "Layer",
+      "bbox_px": [
+        569,
+        468,
+        1476,
+        1872
+      ],
+      "pixels_alpha_gt_half": 488185,
+      "new_name": "08_bodice_dress",
+      "suggested_bones": [
+        "hips",
+        "chest",
+        "skirt_L",
+        "skirt_R"
+      ],
+      "review_vi": "Thân, váy và tà liền. Tách hoặc chia trọng số để ngực chuyển động mà gấu váy giữ được độ trễ."
+    },
+    {
+      "index": 9,
+      "name": "Layer",
+      "bbox_px": [
+        513,
+        529,
+        930,
+        1126
+      ],
+      "pixels_alpha_gt_half": 74493,
+      "new_name": "09_arm_L",
+      "suggested_bones": [
+        "upperarm_L",
+        "forearm_L",
+        "hand_L"
+      ],
+      "review_vi": "Vai, tay áo và bàn tay liền. Chia trọng số tại khuỷu và cổ tay. Kiểm tra mảnh tóc ở vai."
+    },
+    {
+      "index": 10,
+      "name": "Layer",
+      "bbox_px": [
+        1116,
+        530,
+        1527,
+        1122
+      ],
+      "pixels_alpha_gt_half": 71424,
+      "new_name": "10_arm_R",
+      "suggested_bones": [
+        "upperarm_R",
+        "forearm_R",
+        "hand_R"
+      ],
+      "review_vi": "Vai, tay áo và bàn tay liền. Chia trọng số tại khuỷu và cổ tay. Kiểm tra mảnh tóc ở vai."
+    },
+    {
+      "index": 11,
+      "name": "Layer",
+      "bbox_px": [
+        918,
+        368,
+        1127,
+        420
+      ],
+      "pixels_alpha_gt_half": 2063,
+      "new_name": "11_head_sides",
+      "suggested_bones": [
+        "head"
+      ],
+      "review_vi": "Hai mảnh nhỏ hai bên đầu. Kiểm tra mép tóc sát tai."
+    },
+    {
+      "index": 12,
+      "name": "Layer",
+      "bbox_px": [
+        926,
+        202,
+        1116,
+        466
+      ],
+      "pixels_alpha_gt_half": 38401,
+      "new_name": "12_face_hair",
+      "suggested_bones": [
+        "head"
+      ],
+      "review_vi": "Còn mắt, miệng và tóc trên mặt. Làm nền mặt sạch trước khi đổi biểu cảm."
+    },
+    {
+      "index": 13,
+      "name": "Layer",
+      "bbox_px": [
+        1009,
+        426,
+        1037,
+        438
+      ],
+      "pixels_alpha_gt_half": 137,
+      "new_name": "13_mouth_patch",
+      "suggested_bones": [
+        "head"
+      ],
+      "review_vi": "Mảng nhỏ vùng miệng. Cần thêm hình miệng mở nếu muốn nói."
+    },
+    {
+      "index": 14,
+      "name": "Layer",
+      "bbox_px": [
+        952,
+        353,
+        1096,
+        388
+      ],
+      "pixels_alpha_gt_half": 2565,
+      "new_name": "14_eyes_pair",
+      "suggested_bones": [
+        "head"
+      ],
+      "review_vi": "Hai mắt chung lớp, còn cả tròng. Làm sạch trước khi liếc mắt."
+    },
+    {
+      "index": 15,
+      "name": "Layer",
+      "bbox_px": [
+        963,
+        352,
+        1086,
+        383
+      ],
+      "pixels_alpha_gt_half": 1502,
+      "new_name": "15_iris_pair",
+      "suggested_bones": [
+        "gaze"
+      ],
+      "review_vi": "Hai tròng chung lớp. Kiểm tra viền, tạo vùng cắt theo mí."
+    },
+    {
+      "index": 16,
+      "name": "Layer",
+      "bbox_px": [
+        942,
+        344,
+        1108,
+        376
+      ],
+      "pixels_alpha_gt_half": 1128,
+      "new_name": "16_lash_pair",
+      "suggested_bones": [
+        "lid_L",
+        "lid_R"
+      ],
+      "review_vi": "Hai mi trên chung lớp. Cần thêm dáng mắt nhắm hoặc lưới biến dạng và mặt nền sạch."
+    },
+    {
+      "index": 17,
+      "name": "Layer",
+      "bbox_px": [
+        958,
+        323,
+        1082,
+        329
+      ],
+      "pixels_alpha_gt_half": 167,
+      "new_name": "17_brow_pair",
+      "suggested_bones": [
+        "brow_L",
+        "brow_R"
+      ],
+      "review_vi": "Hai mảng vùng mày, kiểm tra độ rõ và phần mày trên nền."
+    },
+    {
+      "index": 18,
+      "name": "Layer",
+      "bbox_px": [
+        888,
+        179,
+        1158,
+        431
+      ],
+      "pixels_alpha_gt_half": 43365,
+      "new_name": "18_bangs",
+      "suggested_bones": [
+        "head",
+        "fringe_L",
+        "fringe_R"
+      ],
+      "review_vi": "Tóc mái và hai bên. Kiểm tra lớp tóc trùng bên dưới khi lắc đầu."
+    }
+  ]
+}
