@@ -1,0 +1,7 @@
+{
+  "name":"sandrone-fagio-offline",
+  "version":"7.0.0",
+  "private":true,
+  "scripts":{"test":"node check.mjs && node seam.mjs","details":"node render.mjs --details","still":"node render.mjs --still","render":"node render.mjs"},
+  "dependencies":{"@esotericsoftware/spine-core":"4.2.121","@napi-rs/canvas":"0.1.80"}
+}

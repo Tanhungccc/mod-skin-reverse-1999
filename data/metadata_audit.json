@@ -1,0 +1,291 @@
+{
+  "old_sizes": {
+    "308602_luxi_room.skel": 287097,
+    "308602_luxi_fight.skel": 555506,
+    "308602_luxi_ui.skel": 193502,
+    "308602_luxi_z_fight.skel": 119724
+  },
+  "reported_bundle_sizes": {
+    "308602_luxi_room.skel": 371270,
+    "308602_luxi_fight.skel": 707659,
+    "308602_luxi_ui.skel": 252441,
+    "308602_luxi_z_fight.skel": 173736
+  },
+  "clips_per_contract": {
+    "spine_308602/308602_luxi_fight.skel": 40,
+    "spine_308602/308602_luxi_room.skel": 31,
+    "spine_308602/308602_luxi_ui.skel": 27,
+    "spine_308602_z/308602_luxi_z_fight.skel": 1
+  },
+  "anchor_counts": {
+    "308602_luxi_room.skel": 17,
+    "308602_luxi_fight.skel": 17,
+    "308602_luxi_ui.skel": 17,
+    "308602_luxi_z_fight.skel": 1
+  },
+  "timeline_count": 22,
+  "duration_null": 22,
+  "prefab_count": 37,
+  "particle_count": 3217,
+  "prefabs": {
+    "luxi_skill1_01": {
+      "particleSystems": 80,
+      "branches": [
+        "luxi_skill1_01_r",
+        "luxi_skill1_01_l"
+      ]
+    },
+    "luxi_skill1_02": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_skill1_02_r",
+        "luxi_skill1_02_l"
+      ]
+    },
+    "luxi_skill1_03": {
+      "particleSystems": 4,
+      "branches": [
+        "luxi_skill1_03_r",
+        "luxi_skill1_03_l"
+      ]
+    },
+    "luxi_skill1_04": {
+      "particleSystems": 4,
+      "branches": [
+        "luxi_skill1_04_r",
+        "luxi_skill1_04_l"
+      ]
+    },
+    "luxi_skill1_05_hit": {
+      "particleSystems": 106,
+      "branches": [
+        "luxi_skill1_05_hit_r",
+        "luxi_skill1_05_hit_l"
+      ]
+    },
+    "luxi_skill1_06": {
+      "particleSystems": 100,
+      "branches": [
+        "luxi_skill1_06_r",
+        "luxi_skill1_06_l"
+      ]
+    },
+    "luxi_skill1_07": {
+      "particleSystems": 30,
+      "branches": [
+        "luxi_skill1_07_r",
+        "luxi_skill1_07_l"
+      ]
+    },
+    "luxi_skill1_08_hit": {
+      "particleSystems": 92,
+      "branches": [
+        "luxi_skill1_08_hit_r",
+        "luxi_skill1_08_hit_l"
+      ]
+    },
+    "luxi_skill1_09_hit": {
+      "particleSystems": 40,
+      "branches": [
+        "luxi_skill1_09_hit_r",
+        "luxi_skill1_09_hit_l"
+      ]
+    },
+    "luxi_skill2_01": {
+      "particleSystems": 92,
+      "branches": [
+        "luxi_skill2_01_r",
+        "luxi_skill2_01_l"
+      ]
+    },
+    "luxi_skill2_02": {
+      "particleSystems": 4,
+      "branches": [
+        "luxi_skill2_02_r",
+        "luxi_skill2_02_l"
+      ]
+    },
+    "luxi_skill2_03_hit": {
+      "particleSystems": 40,
+      "branches": [
+        "luxi_skill2_03_r",
+        "luxi_skill2_03_l"
+      ]
+    },
+    "luxi_skill2_04": {
+      "particleSystems": 134,
+      "branches": [
+        "luxi_skill2_04_r",
+        "luxi_skill2_04_l"
+      ]
+    },
+    "luxi_skill2_05_hit": {
+      "particleSystems": 46,
+      "branches": [
+        "luxi_skill2_05_r",
+        "luxi_skill2_05_l"
+      ]
+    },
+    "luxi_skill3_01": {
+      "particleSystems": 18,
+      "branches": [
+        "luxi_skill3_01_r",
+        "luxi_skill3_01_l"
+      ]
+    },
+    "luxi_skill3_02": {
+      "particleSystems": 174,
+      "branches": [
+        "luxi_skill3_02_r",
+        "luxi_skill3_02_l"
+      ]
+    },
+    "luxi_skill3_03_hit": {
+      "particleSystems": 26,
+      "branches": [
+        "luxi_skill3_03_hit_r",
+        "luxi_skill3_03_hit_l"
+      ]
+    },
+    "luxi_skill3_04": {
+      "particleSystems": 194,
+      "branches": [
+        "luxi_skill3_04_r",
+        "luxi_skill3_04_l"
+      ]
+    },
+    "luxi_skill3_05_hit": {
+      "particleSystems": 28,
+      "branches": [
+        "luxi_skill3_05_hit_r",
+        "luxi_skill3_05_hit_l"
+      ]
+    },
+    "luxi_unique_01": {
+      "particleSystems": 282,
+      "branches": [
+        "luxi_unique_01_r",
+        "luxi_unique_01_l"
+      ]
+    },
+    "luxi_unique_01_1": {
+      "particleSystems": 234,
+      "branches": [
+        "luxi_unique_01_1_r",
+        "luxi_unique_01_1_l"
+      ]
+    },
+    "luxi_unique_01_1_jinjie": {
+      "particleSystems": 243,
+      "branches": [
+        "luxi_unique_01_1_jinjie_r",
+        "luxi_unique_01_1_jinjie_l"
+      ]
+    },
+    "luxi_unique_01_jinjie": {
+      "particleSystems": 290,
+      "branches": [
+        "luxi_unique_01_jinjie_r",
+        "luxi_unique_01_jinjie_l"
+      ]
+    },
+    "luxi_unique_02": {
+      "particleSystems": 414,
+      "branches": [
+        "luxi_unique_02_r",
+        "luxi_unique_02_l"
+      ]
+    },
+    "luxi_unique_02_1": {
+      "particleSystems": 380,
+      "branches": [
+        "luxi_unique_02_1_r",
+        "luxi_unique_02_1_l"
+      ]
+    },
+    "luxi_unique_03": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_03_r",
+        "luxi_unique_03_l"
+      ]
+    },
+    "luxi_unique_03_1": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_03_1_r",
+        "luxi_unique_03_1_l"
+      ]
+    },
+    "luxi_unique_04": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_04_r",
+        "luxi_unique_04_l"
+      ]
+    },
+    "luxi_unique_04_1": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_04_1_r",
+        "luxi_unique_04_1_l"
+      ]
+    },
+    "luxi_unique_05": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_05_r",
+        "luxi_unique_05_l"
+      ]
+    },
+    "luxi_unique_05_1": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_05_1_r",
+        "luxi_unique_05_1_l"
+      ]
+    },
+    "luxi_unique_06": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_06_r",
+        "luxi_unique_06_l"
+      ]
+    },
+    "luxi_unique_06_1": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_06_1_r",
+        "luxi_unique_06_1_l"
+      ]
+    },
+    "luxi_unique_07": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_07_r",
+        "luxi_unique_07_l"
+      ]
+    },
+    "luxi_unique_07_1": {
+      "particleSystems": 8,
+      "branches": [
+        "luxi_unique_07_1_r",
+        "luxi_unique_07_1_l"
+      ]
+    },
+    "luxi_unique_08": {
+      "particleSystems": 40,
+      "branches": [
+        "luxi_unique_08_r",
+        "luxi_unique_08_l"
+      ]
+    },
+    "luxi_unique_08_1": {
+      "particleSystems": 34,
+      "branches": [
+        "luxi_unique_08_1_r",
+        "luxi_unique_08_1_l"
+      ]
+    }
+  }
+}

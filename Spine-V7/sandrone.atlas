@@ -1,0 +1,165 @@
+sandrone.png
+size: 2048,4096
+filter: Linear,Linear
+pma: false
+topwear
+  bounds: 3,3,434,672
+fx_dial
+  bounds: 443,3,512,512
+legwear_R
+  bounds: 961,3,77,468
+legwear_L
+  bounds: 1044,3,77,467
+back_hair
+  bounds: 1127,3,172,319
+bottomwear
+  bounds: 1305,3,434,311
+handwear_L
+  bounds: 1745,3,200,287
+handwear_R
+  bounds: 1745,296,198,284
+fx_wheel
+  bounds: 1305,320,256,256
+headwear_back
+  bounds: 1044,476,192,209
+face
+  bounds: 1951,3,93,128
+fx_star
+  bounds: 1567,320,128,128
+front_hair
+  bounds: 1567,454,131,122
+footwear_L
+  bounds: 1951,137,48,105
+footwear_R
+  bounds: 1951,248,47,104
+fx_ray
+  bounds: 443,521,512,96
+neck
+  bounds: 2005,137,38,51
+ears
+  bounds: 1242,582,103,27
+eyelash
+  bounds: 1949,358,83,22
+eyewhite
+  bounds: 1949,386,71,19
+irides
+  bounds: 1949,411,61,16
+mouth
+  bounds: 1704,320,16,8
+eyebrow
+  bounds: 1949,433,75,7
+gear
+  bounds: 1351,580,352,352
+gold
+  bounds: 442,621,272,272
+veil
+  bounds: 4,679,256,256
+impact
+  bounds: 472,897,236,236
+pulse
+  bounds: 1708,902,232,232
+petal
+  bounds: 619,1148,314,164
+star
+  bounds: 1873,1138,146,146
+beam
+  bounds: 937,1280,704,128
+flow0
+  bounds: 4,1152,442,126
+flow1
+  bounds: 4,1282,442,126
+flow2
+  bounds: 451,1339,442,126
+flow3
+  bounds: 4,1412,442,126
+flow4
+  bounds: 898,1412,442,126
+flow5
+  bounds: 1345,1412,442,126
+flow6
+  bounds: 451,1469,442,126
+flow7
+  bounds: 4,1542,442,126
+flow8
+  bounds: 898,1542,442,126
+flow9
+  bounds: 1345,1542,442,126
+flow10
+  bounds: 451,1599,442,126
+flow11
+  bounds: 4,1672,442,126
+flow12
+  bounds: 898,1672,442,126
+flow13
+  bounds: 1345,1672,442,126
+flow14
+  bounds: 451,1729,442,126
+flow15
+  bounds: 4,1802,442,126
+shard
+  bounds: 1984,1288,53,95
+frost
+  bounds: 1879,1399,74,74
+azur
+  bounds: 5,2053,706,1024
+automate
+  bounds: 722,2053,666,1024
+armUpper
+  bounds: 1400,2053,212,106
+armLower
+  bounds: 1400,2168,210,92
+armHand
+  bounds: 1624,2053,104,154
+pivot
+  bounds: 1740,2053,88,88
+stream0
+  bounds: 5,3090,984,406
+stream1
+  bounds: 1005,3090,984,406
+filament
+  bounds: 6,3510,980,235
+comet
+  bounds: 1000,3520,300,92
+porcelain
+  bounds: 1400,2266,558,809
+skirtInside
+  bounds: 1748,3750,273,270
+ottoman
+  bounds: 5,3750,307,278
+extended
+  bounds: 328,3750,201,329
+resting
+  bounds: 547,3750,149,333
+thighFar
+  bounds: 720,3750,188,168
+thighNear
+  bounds: 920,3750,188,168
+call
+  bounds: 1120,3750,620,314
+
+steps.png
+size: 2048,1024
+filter: Linear,Linear
+pma: false
+sleeve0
+  bounds: 1552,210,132,164
+approach0
+  bounds: 2,2,380,508
+sleeve1
+  bounds: 1695,210,132,164
+approach1
+  bounds: 386,2,380,508
+approach2
+  bounds: 770,2,380,508
+approach3
+  bounds: 1154,2,380,508
+approach4
+  bounds: 2,514,380,508
+ankleCel
+  bounds: 1552,4,170,179
+approach5
+  bounds: 386,514,380,508
+approach6
+  bounds: 770,514,380,508
+approach7
+  bounds: 1154,514,380,508

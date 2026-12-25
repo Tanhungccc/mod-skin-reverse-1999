@@ -1,0 +1,30 @@
+{
+  "originalAtlasPageSHA256": "ac2e1245ea651f6ef124e96005f447cae430777e574e7e46afab96cd33b699b4",
+  "unmodifiedOtherClips": 15,
+  "poses": [
+    "approach0",
+    "approach1",
+    "approach2",
+    "approach3",
+    "approach4",
+    "approach5",
+    "approach6",
+    "approach7"
+  ],
+  "samples": 723,
+  "samplingHz": 120,
+  "singleVisiblePose": true,
+  "scaleXY": [
+    1,
+    1
+  ],
+  "controls": [
+    "hip",
+    "balance",
+    "pour0",
+    "pour1",
+    "swing"
+  ],
+  "wholeBodyTurnDegrees": 0,
+  "liveTest": false
+}

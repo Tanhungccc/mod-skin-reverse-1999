@@ -1,0 +1,125 @@
+{
+  "testedRuntime": "Spine Core 4.2.121 JS",
+  "liveClientTested": false,
+  "release": "OFFLINE_ONLY",
+  "bones": 240,
+  "slots": 182,
+  "regions": 78,
+  "setupAnchors": 17,
+  "maxWorldSetupError": 0.000015441273177430048,
+  "stands": 18,
+  "turns": 189,
+  "seated": 156,
+  "maxClockError": 0,
+  "frames": 2114,
+  "triangles": 16358132,
+  "meshFlipsOrCollapsed": 0,
+  "laserPeaks": 12,
+  "beamEndpointSamples": 126,
+  "flipped": {},
+  "paths": 420,
+  "errArc": 0.00025294437878248905,
+  "jointChecks": 726,
+  "maxBeamOffset": 0.000025292248244404285,
+  "maxTargetDrift": 0.00023415164133814168,
+  "chargeBar": false,
+  "helixFrames": 16,
+  "tests": {
+    "born": {
+      "duration": 0.6,
+      "frames": 38
+    },
+    "idle": {
+      "duration": 2.7,
+      "frames": 164
+    },
+    "hit": {
+      "duration": 0.32,
+      "frames": 21
+    },
+    "die": {
+      "duration": 0.45,
+      "frames": 28
+    },
+    "sleep": {
+      "duration": 3.2,
+      "frames": 194
+    },
+    "idle_trans": {
+      "duration": 2.7,
+      "frames": 164
+    },
+    "hit_trans": {
+      "duration": 0.32,
+      "frames": 21
+    },
+    "die_trans": {
+      "duration": 0.45,
+      "frames": 28
+    },
+    "sleep_trans": {
+      "duration": 3.2,
+      "frames": 194
+    },
+    "skill1": {
+      "duration": 2.633,
+      "frames": 159
+    },
+    "skill1_1": {
+      "duration": 2.7,
+      "frames": 164
+    },
+    "skill1_2": {
+      "duration": 2.7,
+      "frames": 164
+    },
+    "skill2": {
+      "duration": 2.2,
+      "frames": 134
+    },
+    "skill2_1": {
+      "duration": 2.3,
+      "frames": 139
+    },
+    "skill2_2": {
+      "duration": 2.3,
+      "frames": 139
+    },
+    "skill3": {
+      "duration": 2,
+      "frames": 121
+    },
+    "skill3_1": {
+      "duration": 2,
+      "frames": 121
+    },
+    "skill3_2": {
+      "duration": 2,
+      "frames": 121
+    }
+  },
+  "missing": [
+    "a_yanhuabang",
+    "a_yanhuadamuzhi",
+    "a_yanhuadamuzhi2",
+    "a_yanhuashouzhi",
+    "a_yanhuashouzhi2",
+    "special1",
+    "special10o",
+    "special11y",
+    "special12",
+    "special13",
+    "special14",
+    "special15",
+    "special16",
+    "special17",
+    "special27",
+    "special36",
+    "special48",
+    "special50",
+    "special63",
+    "special7",
+    "special8",
+    "special9"
+  ]
+}
